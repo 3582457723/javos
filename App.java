@@ -1,4 +1,3 @@
-import java.io.Console;
 import java.io.IOException;
 import java.io.InputStream;
 
@@ -298,7 +297,7 @@ public class App {
                 System.out.println("");
                 Thread.sleep(10);
             }
-        } else if (command.equals("echo")) {
+        } else if (command.equals("echo ")) {
             //オプションコマンド読みとり(echo [message])
             String message = command.substring(5); // "echo "の後の部分を取得
             System.out.println(message);
